@@ -1,0 +1,13 @@
+[package]
+name = "json-parser"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Serde: a generic serialization/deserialization framework for Rust.
+# The "derive" feature enables #[derive(Serialize, Deserialize)] on your types.
+serde = { version = "1.0", features = ["derive"] }
+
+# serde_json: JSON-specific data format implementation built on serde.
+# Provides parsing (from_str), generation (to_string), and the Value type for dynamic JSON.
+serde_json = "1.0"
